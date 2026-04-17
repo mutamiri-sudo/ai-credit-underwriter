@@ -1,0 +1,20 @@
+{
+  "name": "credit-fraud-monitor-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "engines": { "node": ">=20.6.0" },
+  "scripts": {
+    "dev": "node --watch --env-file=.env index.js",
+    "start": "node --env-file=.env index.js",
+    "test": "node --test",
+    "build:web": "npm --prefix ../web run build",
+    "prod": "npm run build:web && npm start"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.1"
+  }
+}
