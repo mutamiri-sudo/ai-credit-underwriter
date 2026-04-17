@@ -7,7 +7,8 @@ distributor, or merchant finance platform would use internally.
 
 **Stack:** Node + Express · React + Vite · Anthropic SDK (Claude Sonnet 4.6) · Tailwind
 
-> **Live demo:** _[paste Render URL here after deploy]_
+> **Live demo:** **https://credit-fraud-monitor.onrender.com**
+> _(Free Render tier — cold start after 15 min idle takes ~30s.)_
 
 ---
 
